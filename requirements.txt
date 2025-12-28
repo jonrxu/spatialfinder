@@ -1,0 +1,50 @@
+# Setup
+setuptools
+
+# Core ML/DS and Image Processing
+numpy==1.23.5
+scipy>=1.11.0
+pandas>=2.0.0
+pyarrow
+scikit-learn>=1.3.0
+scikit-image
+matplotlib>=3.7.0
+Pillow
+opencv-python>=4.8.0
+tqdm==4.64.1
+
+# TensorFlow for GPU
+# Standard tensorflow package includes GPU support since v2.1
+tensorflow==2.12.0
+
+# StarDist and dependencies
+stardist==0.9.1
+csbdeep
+h5py
+multiprocess==0.70.17
+
+# WSI/TIFF handling
+tiffslide==1.5.0
+tifffile
+openslide-python
+czifile
+pydicom
+pylibCZIrw
+
+# PyTorch stack (from original file, in case other models are used)
+torch
+torchvision
+timm
+
+# Other utilities
+zarr
+umap-learn
+natsort==8.2.0
+xgboost>=1.7.4
+fastdist==1.1.6
+transformers
+
+# Web components (from new list)
+fastapi
+uvicorn
+sse-starlette

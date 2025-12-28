@@ -1,0 +1,48 @@
+name: stardist_environment
+channels:
+  - conda-forge
+dependencies:
+  # -- Core Infrastructure --
+  - python=3.10
+  - pip
+  - cudatoolkit=11.8
+
+  # -- ML & Scientific Computing --
+  - tensorflow
+  - pytorch
+  - torchvision
+  - torchaudio
+  - stardist
+  - scikit-learn
+  - scikit-image
+  - xgboost
+  - transformers
+  
+  # -- Core Data & Image Handling --
+  - numpy
+  - scipy
+  - pandas
+  - h5py
+  - openslide-python
+  - tiffslide
+  - tifffile
+  - pydicom
+  - czifile
+  - opencv
+  - pillow
+  
+  # -- Utilities --
+  - tqdm
+  - multiprocess
+  - natsort
+  - bioimageio.core
+  - setuptools
+  
+  # -- Optional Web Components --
+  - fastapi
+  - uvicorn
+  - sse-starlette
+  
+  # -- Packages only available via pip --
+  - pip:
+    - fastdist 

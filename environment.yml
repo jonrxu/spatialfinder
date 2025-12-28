@@ -1,0 +1,83 @@
+name: spatialfinder
+channels:
+  - pytorch
+  - conda-forge
+  - defaults
+dependencies:
+  # Core Python
+  - python=3.9
+  - pip
+  
+  # PyTorch with CUDA (adjust cudatoolkit version as needed)
+  - pytorch=1.12.1
+  - torchvision=0.13.1
+  - torchaudio=0.12.1
+  - cudatoolkit=11.3
+  
+  # Pip dependencies
+  - pip:
+    # Core scientific computing
+    - numpy==1.23.5
+    - pandas==1.5.3
+    - scipy==1.10.1
+    - scikit-learn==1.2.2
+    
+    # Data formats and storage
+    - h5py==3.8.0
+    - zarr==2.14.2
+    - numcodecs==0.11.0
+    - pyarrow
+    
+    # Image processing
+    - pillow==9.5.0
+    - opencv-python
+    - scikit-image
+    
+    # Whole slide image handling
+    - openslide-python==1.3.0
+    - tifffile==2023.4.12
+    - tiffslide==1.5.0
+    - imagecodecs==2023.3.16
+    - czifile
+    - pydicom
+    - pylibCZIrw
+    
+    # Deep learning models
+    - tensorflow==2.12.0
+    - timm
+    - transformers==4.29.2
+    - open_clip_torch==2.19.0
+    
+    # StarDist for nucleus segmentation
+    - stardist==0.9.1
+    - csbdeep
+    
+    # Machine learning utilities
+    - xgboost>=1.7.4
+    - umap-learn==0.5.3
+    
+    # Utilities
+    - tqdm==4.65.0
+    - natsort==8.2.0
+    - fastdist==1.1.6
+    - multiprocess==0.70.17
+    - shapely
+    - ftfy==6.1.1
+    - regex==2023.5.5
+    
+    # Visualization
+    - matplotlib==3.7.1
+    - seaborn==0.12.2
+    
+    # Development tools
+    - pytest==7.3.1
+    - ipykernel==6.23.1
+    - ipython
+    - jupyter
+    - black==23.3.0
+    
+    # Optional: Web API (for TissueLab integration)
+    - fastapi
+    - uvicorn
+    - sse-starlette
+
